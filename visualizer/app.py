@@ -6,7 +6,7 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 app = FastAPI()
-app.mount("/static", StaticFiles(directory="visualizer/static"), name="static")
+app.mount("/static", StaticFiles(directory="static"), name="static")
 
 word_counter = Counter()
 connected_clients = []
